@@ -12,6 +12,7 @@ Dieses Repository enthält die offizielle Webseite von **RENASS TROCKENBAU**, Ih
 ---
 
 ## 📞 Kontakt & Standort
+
 Haben Sie Fragen zu Ihrem Bauvorhaben oder wünschen Sie ein unverbindliches Angebot? Kontaktieren Sie uns gerne:
 
 * **Unternehmen:** RENASS TROCKENBAU (Meisterbetrieb)
