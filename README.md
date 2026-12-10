@@ -40,6 +40,7 @@ Haben Sie Fragen zu Ihrem Bauvorhaben oder wünschen Sie ein unverbindliches Ang
 * **Hinweis zur Nutzung:** Dieses Repository dient ausschleßlich als Lern- und Entwicklungsprojekt; alle Inhalte sind vorläufig.
   
    GitHub | Impressum | Datenschutz
+  </div>
 
   
 
