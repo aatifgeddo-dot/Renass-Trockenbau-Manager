@@ -27,12 +27,14 @@ Haben Sie Fragen zu Ihrem Bauvorhaben oder wünschen Sie ein unverbindliches Ang
 
 ## 💻 Technischer Hinweis (Entwicklung)
 
+
 * Hauptdatei: `index.html`
   <footer>
 <p>© 2026 RENASS TROCKENBAU MANAGER (Meisterbetrieb). Alle Rechte Vorbehalten.</p>
 <p>
   <a href=""impretssum.html">Impressum</a>
 <a href="datenschutz.html">Datenschutzerklärung</a>
+  
 </p>
 </footer>
 
@@ -40,6 +42,7 @@ Haben Sie Fragen zu Ihrem Bauvorhaben oder wünschen Sie ein unverbindliches Ang
 * **Hinweis zur Nutzung:** Dieses Repository dient ausschleßlich als Lern- und Entwicklungsprojekt; alle Inhalte sind vorläufig.
   
    GitHub | Impressum | Datenschutz
+  
   </div>
 
   
