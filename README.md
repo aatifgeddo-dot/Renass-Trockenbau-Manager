@@ -26,7 +26,7 @@ Haben Sie Fragen zu Ihrem Bauvorhaben oder wünschen Sie ein unverbindliches Ang
 ---
 ## Lizenz (License)
 
-Dises Projekt steht unter der **GPL-2.0 License** Lizenz [License](License) file für details
+Dises Projekt steht unter der **GPL-2.0-License** Lizenz [License](License) file für details
 
 ## 💻 Technischer Hinweis (Entwicklung)
 
