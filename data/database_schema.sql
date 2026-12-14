@@ -15,7 +15,7 @@ INSERT INTO Projects VALUES
 ('PRJ-103', 'Praxis Zentrum', 210, 2, 'Completed', 11200.00),
 ('PRJ-104', 'Neubau Vahrenheide', 600, 5, 'Planned', 30000.00);
 
--- استعلام لحساب إجمالي المساحات والميزانية حسب حالة المشروع
+-- Abfrage zur Berechnung der Gesamtflaeche und des Budgets nach Projektstatus
 SELECT status, COUNT(*) AS total_projects, SUM(area_m2) AS total_area, SUM(budget_eur) AS total_budget
 FROM Projects
 GROUP BY status;
