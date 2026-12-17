@@ -1,3 +1,4 @@
+<img width="1071" height="512" alt="logo_manager" src="https://github.com/user-attachments/assets/9fea8c54-cb42-4b3c-b7b0-2caa0aa23ac6" />
 
 # RENASS TROCKENBAU MANAGER
 
