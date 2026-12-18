@@ -1,3 +1,4 @@
+<img width="2048" height="768" alt="kosti_jostic" src="https://github.com/user-attachments/assets/4f57b3b2-0501-4be8-9676-ce56f68ec484" />
 
 # RENASS TROCKENBAU MANAGER
 
